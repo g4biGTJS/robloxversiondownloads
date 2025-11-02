@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+
+<!--
+    rdd - https://github.com/latte-soft/rdd
+    
+    Unofficial Fork
+    Maintained by: glacierstudios
+    Made by: yuxxgrahh
+
+    Original Copyright (C) 2024-2024 Latte Softworks <latte.to> | MIT License
+-->
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Glcr - Unofficial Fork</title>
+        <link rel="icon" href="favicon.svg">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <div class="container">
+            <header class="header-section">
+                <h1 class="title">Roblox Deployment Downloader</h1>
+                <p class="subtitle">Unofficial Fork</p>
+            </header>
+
+            <div class="info-section">
+                <p class="info-text">
+                    <a target="_blank" href="https://github.com/latte-soft/rdd">Original GitHub Repository</a><br>
+                    Original Copyright (c) 2024-2025 Latte Softworks <a target="_blank" href="https://latte.to">&lt;latte.to&gt;</a> | 
+                    <a target="_blank" href="https://github.com/latte-soft/rdd/blob/master/LICENSE">MIT License</a>
+                </p>
+                
+                <div class="fork-notice">
+                    <p><strong>⚠️ UNOFFICIAL FORK</strong></p>
+                    <p>Maintained by: <strong>glacierstudios</strong></p>
+                    <p>Made by: <strong>yuxxgrahh</strong></p>
+                </div>
+            </div>
+
+            <noscript>
+                <div class="noscript-warning">
+                    <p>⚠️ This site doesn't work without JavaScript enabled!</p>
+                </div>
+            </noscript>
+
+            <!-- Shown by rdd.js if there's no query args -->
+            <div hidden id="downloadFormDiv">
+                <form id="downloadForm" target="_blank" action="" class="download-form">
+                    <div class="form-group">
+                        <label for="binaryType">Binary Type:</label>
+                        <select id="binaryType" name="binaryType">
+                            <option value="WindowsPlayer">WindowsPlayer</option>
+                            <option value="WindowsStudio64">WindowsStudio64</option>
+                            <option value="MacPlayer">MacPlayer</option>
+                            <option value="MacStudio">MacStudio</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="channel">Channel Name:</label>
+                        <input id="channel" name="channel" type="text" placeholder="LIVE">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="version">Version Hash:</label>
+                        <input id="version" name="version" type="text">
+                        <span class="optional-tag">(Optional)</span>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <label for="compressZip">Compress Output Zip:</label>
+                        <input id="compressZip" name="compressZip" type="checkbox">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="compressionLevel">Zip Compression Level (1-9):</label>
+                        <input id="compressionLevel" name="compressionLevel" type="number" min="1" max="9" value="5">
+                    </div>
+
+                    <div class="button-group">
+                        <button type="button" class="btn btn-primary" onclick="downloadFromForm();">Download</button>
+                        <button type="button" class="btn btn-secondary" onclick="copyPermLink();">Copy Permanent Link</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="console-section">
+                <output id="consoleText" class="console-output"></output>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p class="footer-warning">
+                ⚠️ The only <i>official</i> host of RDD is <a href="https://rdd.latte.to"><b>rdd.latte.to</b></a>. 
+                Under no circumstances is Latte Softworks responsible for any potential harm caused by using an unofficial fork/rehost of RDD, 
+                though anyone is free to fork off of or rehost RDD under its license.
+            </p>
+            <p>Unofficial Fork • Maintained by GlacierStudios • Made by yuxxgrahh</p>
+        </footer>
+
+        <script src="js/jszip.min.js"></script>
+        <script src="js/rdd.js"></script>
+    </body>
+</html>
